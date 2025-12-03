@@ -1,0 +1,3 @@
+<template>
+  Foo Page
+</template>
